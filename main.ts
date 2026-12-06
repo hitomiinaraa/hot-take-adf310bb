@@ -1,3 +1,4 @@
+// A kettle hums softly while daylight gathers.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 mkdirSync("/output", { recursive: true });
